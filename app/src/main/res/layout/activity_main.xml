@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <SeekBar
+        android:id="@+id/sb_v_redBar"
+        android:layout_width="366dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:max="255"
+        android:progress="0"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_redText"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.577"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <SeekBar
+        android:id="@+id/sb_v_bluebar"
+        android:layout_width="366dp"
+        android:layout_height="28dp"
+        android:max="255"
+        android:progress="0"
+        app:layout_constraintBottom_toTopOf="@+id/sb_v_greenbar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.488"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.82" />
+
+    <SeekBar
+        android:id="@+id/sb_v_greenbar"
+        android:layout_width="366dp"
+        android:layout_height="28dp"
+        android:layout_marginTop="56dp"
+        android:max="255"
+        android:progress="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.488"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.088" />
+
+    <TextView
+        android:id="@+id/tv_v_redText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginBottom="4dp"
+        android:text="Red:"
+        app:layout_constraintBottom_toTopOf="@+id/sb_v_bluebar"
+        app:layout_constraintStart_toStartOf="@+id/sb_v_redBar" />
+
+    <TextView
+        android:id="@+id/tv_v_redvalue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="4dp"
+        android:text="0"
+        app:layout_constraintBottom_toTopOf="@+id/sb_v_bluebar"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_redText" />
+
+    <TextView
+        android:id="@+id/tv_v_blueText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="11dp"
+        android:text="Blue:"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_v_bluevalue"
+        app:layout_constraintStart_toStartOf="@+id/sb_v_greenbar" />
+
+    <TextView
+        android:id="@+id/tv_v_bluevalue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="25dp"
+        android:text="0"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_blueText"
+        app:layout_constraintTop_toTopOf="@+id/sb_v_bluebar" />
+
+    <TextView
+        android:id="@+id/tv_v_greenText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="11dp"
+        android:text="Green:"
+        app:layout_constraintStart_toStartOf="@+id/sb_v_greenbar"
+        app:layout_constraintTop_toBottomOf="@+id/sb_v_greenbar" />
+
+    <TextView
+        android:id="@+id/tv_v_greenvalue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="1dp"
+        android:text="0"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_greenText"
+        app:layout_constraintTop_toBottomOf="@+id/sb_v_greenbar" />
+
+    <TextView
+        android:id="@+id/tv_v_hexText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:text="Hex Representation:"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_v_hexvalue"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_hexvalue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="38dp"
+        android:text="rawr"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_hexText"
+        app:layout_constraintTop_toBottomOf="@+id/sb_v_greenbar" />
+
+    <Button
+        android:id="@+id/btn_v_savecolor"
+        android:layout_width="359dp"
+        android:layout_height="49dp"
+        android:layout_marginStart="27dp"
+        android:layout_marginEnd="27dp"
+        android:text="Save Color"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.29" />
+
+    <ListView
+        android:id="@+id/lv_v_colorList"
+        android:layout_width="397dp"
+        android:layout_height="478dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginEnd="1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
